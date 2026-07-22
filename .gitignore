@@ -1,0 +1,33 @@
+# Workspace dependencies
+node_modules/
+
+# App dependencies and builds
+client/node_modules/
+client/dist/
+server/node_modules/
+server/dist/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+client/.env
+client/.env.*
+!client/.env.example
+server/.env
+server/.env.*
+!server/.env.example
+
+# Logs and temporary files
+logs/
+*.log
+coverage/
+.vite/
+.tmp/
+
+# Editor and OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.swp

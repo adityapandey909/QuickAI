@@ -1,0 +1,144 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+* {
+	font-family: "DM Sans", sans-serif;
+	box-sizing: border-box;
+}
+
+@theme {
+	--color-primary: #e85d45;
+}
+
+:root {
+	font-family: "DM Sans", sans-serif;
+	color: #17212b;
+	background: #fbfaf7;
+	font-synthesis: none;
+	text-rendering: optimizeLegibility;
+}
+
+body {
+	margin: 0;
+	min-width: 320px;
+	background: #fbfaf7;
+}
+
+button,
+a {
+	transition: all 180ms ease;
+}
+
+.display-font {
+	font-family: "Space Grotesk", sans-serif;
+}
+
+.landing-grid {
+	background-color: #fbfaf7;
+	background-image:
+		linear-gradient(rgba(23, 33, 43, 0.045) 1px, transparent 1px),
+		linear-gradient(90deg, rgba(23, 33, 43, 0.045) 1px, transparent 1px);
+	background-size: 42px 42px;
+}
+
+.hero-glow {
+	background:
+		radial-gradient(
+			circle at 50% 38%,
+			rgba(244, 191, 94, 0.25),
+			transparent 30%
+		),
+		radial-gradient(
+			circle at 12% 70%,
+			rgba(103, 202, 180, 0.18),
+			transparent 28%
+		);
+}
+
+.section-kicker {
+	color: #e85d45;
+	font-size: 0.7rem;
+	font-weight: 700;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+}
+
+.tool-card {
+	background: rgba(255, 255, 255, 0.78);
+	border: 1px solid rgba(23, 33, 43, 0.09);
+	box-shadow: 0 14px 34px rgba(23, 33, 43, 0.06);
+}
+
+.tool-card:hover {
+	border-color: rgba(232, 93, 69, 0.35);
+	box-shadow: 0 20px 40px rgba(23, 33, 43, 0.1);
+}
+
+.reveal {
+	animation: reveal 0.7s both;
+}
+@keyframes reveal {
+	from {
+		opacity: 0;
+		transform: translateY(14px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+.app-surface {
+	background: #f3f5f2;
+}
+.app-panel {
+	background: rgba(255, 255, 255, 0.88);
+	border: 1px solid #e3e8e4;
+	box-shadow: 0 10px 26px rgba(23, 33, 43, 0.04);
+}
+
+.tool-page {
+	background: #f3f5f2;
+	color: #17212b;
+}
+
+.tool-config,
+.tool-result {
+	background: rgba(255, 255, 255, 0.9);
+	border: 1px solid #e1e7e2;
+	box-shadow: 0 12px 28px rgba(23, 33, 43, 0.045);
+}
+
+.tool-config input:not([type="checkbox"]),
+.tool-config textarea,
+.tool-config select {
+	background: #fbfcfa;
+	border-color: #d7e0da;
+	border-radius: 0.75rem;
+}
+
+.tool-config input:focus,
+.tool-config textarea:focus,
+.tool-config select:focus {
+	border-color: #e85d45;
+	box-shadow: 0 0 0 3px rgba(232, 93, 69, 0.12);
+}
+
+.tool-choice {
+	border-color: #d7e0da;
+	background: #fbfcfa;
+}
+
+.tool-choice:hover {
+	border-color: #e85d45;
+	color: #c44531;
+}
+
+.reset-tw,
+.reset-tw * {
+	all: revert !important;
+}
+
+.cl-drawerRoot {
+	z-index: 10;
+}
